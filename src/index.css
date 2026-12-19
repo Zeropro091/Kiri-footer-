@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  /* Bony white / buttercream canvas — exact match to artwork paper */
+  --color-bone: #f3efe3;
+  --color-butter: #faf8f2;
+  --color-cream-line: #d2d8c5;
+
+  /* Sage green spectrum */
+  --color-sage-mist: #dce4d5;
+  --color-sage-soft: #b8c7b0;
+  --color-sage: #7a9478;
+  --color-moss: #4b684e;
+
+  /* Deep forest green */
+  --color-forest: #1c3525;
+  --color-forest-deep: #1b341f;
+  --color-ink: #172d1f;
+  --color-ink-muted: #4d5d4f;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-bone);
+    color: var(--color-ink);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-bone);
+    color: var(--color-ink);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

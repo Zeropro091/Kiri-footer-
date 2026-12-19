@@ -1,0 +1,6 @@
+{
+  "name": "Ruang Nusantara — Community Footer",
+  "description": "A community website footer featuring an illustrated map of Indonesia blending tropical nature and cityscapes in buttercream, sage green, and forest green.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
